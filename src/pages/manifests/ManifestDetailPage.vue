@@ -156,7 +156,7 @@ function toggleAddSelection(id: number) {
         </Button>
         <Button
           size="sm"
-          class="bg-[#173B63] text-xs text-white hover:bg-[#102A43]"
+          class="bg-[#1644E8] text-xs text-white hover:bg-[#1236B8]"
           @click="
             selectedNewShipments = [];
             isAddDialogOpen = true;
@@ -188,7 +188,7 @@ function toggleAddSelection(id: number) {
 
         <div class="rounded-xl border border-[#E2E8F0] bg-white p-4">
           <p class="text-xs text-[#64748B]">Status Manifest</p>
-          <p class="mt-1 text-sm font-bold uppercase text-[#173B63]">
+          <p class="mt-1 text-sm font-bold uppercase text-[#1644E8]">
             {{ manifest.status.replace("_", " ") }}
           </p>
         </div>
@@ -244,7 +244,7 @@ function toggleAddSelection(id: number) {
                   <button
                     v-if="detail.shipment"
                     type="button"
-                    class="font-mono text-xs font-bold text-[#173B63] hover:underline"
+                    class="font-mono text-xs font-bold text-[#1644E8] hover:underline"
                     @click="router.push(`/shipments/${detail.shipment.id}`)"
                   >
                     {{ detail.shipment.awb_number }}
@@ -341,7 +341,7 @@ function toggleAddSelection(id: number) {
               @change="toggleAddSelection(shp.id)"
             />
             <div>
-              <p class="font-mono text-xs font-bold text-[#173B63]">
+              <p class="font-mono text-xs font-bold text-[#1644E8]">
                 {{ shp.awb_number }}
               </p>
               <p class="text-[11px] text-[#64748B]">
@@ -366,7 +366,7 @@ function toggleAddSelection(id: number) {
               selectedNewShipments.length === 0 ||
               addShipmentsMutation.isPending.value
             "
-            class="bg-[#173B63] text-white hover:bg-[#102A43]"
+            class="bg-[#1644E8] text-white hover:bg-[#1236B8]"
             @click="addShipmentsMutation.mutate()"
           >
             Tambahkan ({{ selectedNewShipments.length }})

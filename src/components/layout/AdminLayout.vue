@@ -207,7 +207,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="flex min-h-screen bg-[#F8FAFC] text-[#0F172A]">
+  <div class="flex min-h-screen bg-[#F4F5F8] text-[#0F172A]">
     <!-- Backdrop Mobile -->
     <div
       v-if="isMobileMenuOpen"
@@ -233,7 +233,7 @@ onBeforeUnmount(() => {
           @click="router.push('/dashboard')"
         >
           <div
-            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#173B63] text-white"
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#1644E8] text-white shadow-sm shadow-blue-600/25"
           >
             <Box class="h-5 w-5" />
           </div>
@@ -249,7 +249,7 @@ onBeforeUnmount(() => {
 
         <button
           type="button"
-          class="hidden rounded-md p-1.5 text-[#64748B] hover:bg-slate-100 hover:text-[#0F172A] lg:inline-flex"
+          class="hidden rounded-lg p-1.5 text-[#64748B] hover:bg-blue-50/70 hover:text-[#1644E8] lg:inline-flex"
           :title="isSidebarCollapsed ? 'Perluas Sidebar' : 'Kecilkan Sidebar'"
           @click="isSidebarCollapsed = !isSidebarCollapsed"
         >
@@ -259,7 +259,7 @@ onBeforeUnmount(() => {
 
         <button
           type="button"
-          class="rounded-md p-1.5 text-[#64748B] hover:bg-slate-100 lg:hidden"
+          class="rounded-lg p-1.5 text-[#64748B] hover:bg-slate-100 lg:hidden"
           @click="isMobileMenuOpen = false"
         >
           <X class="h-4 w-4" />
@@ -272,12 +272,12 @@ onBeforeUnmount(() => {
           <button
             type="button"
             :class="[
-              'flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-xs font-semibold transition-colors',
+              'flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-xs font-semibold transition-all',
               !item.children && isItemActive(item)
-                ? 'bg-[#173B63] text-white shadow-xs'
+                ? 'bg-[#1644E8] text-white shadow-[0_6px_16px_-4px_rgba(22,68,232,0.4)]'
                 : item.children && isItemActive(item)
-                  ? 'bg-slate-100 text-[#173B63]'
-                  : 'text-[#475569] hover:bg-slate-100/80 hover:text-[#0F172A]',
+                  ? 'bg-blue-50/80 text-[#1644E8]'
+                  : 'text-[#475569] hover:bg-blue-50/60 hover:text-[#1644E8]',
               isSidebarCollapsed ? 'justify-center px-2' : '',
             ]"
             :title="isSidebarCollapsed ? item.label : undefined"
@@ -309,10 +309,10 @@ onBeforeUnmount(() => {
               :key="child.to"
               :to="child.to"
               :class="[
-                'block rounded-md px-3 py-2 text-xs font-medium transition-colors',
+                'block rounded-lg px-3 py-2 text-xs font-medium transition-colors',
                 isChildActive(child.to)
-                  ? 'bg-[#173B63] font-semibold text-white'
-                  : 'text-[#64748B] hover:bg-slate-100 hover:text-[#0F172A]',
+                  ? 'bg-[#1644E8] font-semibold text-white shadow-xs'
+                  : 'text-[#64748B] hover:bg-blue-50/60 hover:text-[#1644E8]',
               ]"
             >
               {{ child.label }}
@@ -343,7 +343,7 @@ onBeforeUnmount(() => {
           <div class="py-1">
             <button
               type="button"
-              class="flex w-full items-center gap-2.5 px-3.5 py-2 text-xs font-medium text-[#0F172A] hover:bg-slate-50"
+              class="flex w-full items-center gap-2.5 px-3.5 py-2 text-xs font-medium text-[#0F172A] hover:bg-blue-50/60 hover:text-[#1644E8]"
               @click="goToProfile"
             >
               <User class="h-3.5 w-3.5 text-[#64748B]" />
@@ -368,15 +368,15 @@ onBeforeUnmount(() => {
           type="button"
           :title="isSidebarCollapsed ? currentUser.name : undefined"
           :class="[
-            'flex w-full items-center rounded-lg border border-transparent p-2 text-left transition-colors hover:border-[#E2E8F0] hover:bg-[#F8FAFC]',
-            isProfileMenuOpen ? 'border-[#E2E8F0] bg-[#F8FAFC]' : '',
+            'flex w-full items-center rounded-xl border border-transparent p-2 text-left transition-colors hover:border-[#E2E8F0] hover:bg-[#F4F5F8]',
+            isProfileMenuOpen ? 'border-[#E2E8F0] bg-[#F4F5F8]' : '',
             isSidebarCollapsed ? 'justify-center' : 'justify-between gap-2.5',
           ]"
           @click="isProfileMenuOpen = !isProfileMenuOpen"
         >
           <div class="flex min-w-0 items-center gap-2.5">
             <div
-              class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#173B63] text-xs font-bold text-white"
+              class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#1644E8] text-xs font-bold text-white shadow-xs shadow-blue-600/25"
             >
               {{ userInitials }}
             </div>
@@ -408,7 +408,7 @@ onBeforeUnmount(() => {
         <div class="flex items-center gap-3">
           <button
             type="button"
-            class="rounded-md border border-[#E2E8F0] p-1.5 text-[#475569] hover:bg-slate-50 lg:hidden"
+            class="rounded-lg border border-[#E2E8F0] p-1.5 text-[#475569] hover:bg-blue-50/60 hover:text-[#1644E8] lg:hidden"
             @click="isMobileMenuOpen = true"
           >
             <Menu class="h-4 w-4" />

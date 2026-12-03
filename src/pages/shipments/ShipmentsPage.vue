@@ -237,7 +237,7 @@ function serviceLabel(item: ShipmentItem) {
 
       <Button
         size="sm"
-        class="self-start bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43] sm:self-auto"
+        class="self-start bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8] sm:self-auto"
         @click="openCreateModal"
       >
         <Plus class="mr-2 h-4 w-4" />
@@ -254,7 +254,7 @@ function serviceLabel(item: ShipmentItem) {
         :class="[
           'rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors',
           status === tab.value
-            ? 'bg-[#173B63] text-white'
+            ? 'bg-[#1644E8] text-white'
             : 'border border-[#E2E8F0] bg-white text-[#64748B] hover:bg-slate-50 hover:text-[#0F172A]',
         ]"
         @click="
@@ -379,7 +379,7 @@ function serviceLabel(item: ShipmentItem) {
               <td class="whitespace-nowrap px-6 py-3.5">
                 <button
                   type="button"
-                  class="font-mono text-xs font-bold text-[#173B63] hover:text-[#2563EB] hover:underline tabular-nums"
+                  class="font-mono text-xs font-bold text-[#1644E8] hover:text-[#2563EB] hover:underline tabular-nums"
                   @click="router.push(`/shipments/${item.id}`)"
                 >
                   {{ item.awb_number }}
@@ -410,7 +410,7 @@ function serviceLabel(item: ShipmentItem) {
                 </p>
                 <p
                   v-if="item.item_description"
-                  class="mt-0.5 text-[11px] font-medium text-[#173B63]"
+                  class="mt-0.5 text-[11px] font-medium text-[#1644E8]"
                 >
                   Isi: {{ item.item_description }}
                 </p>
@@ -528,7 +528,7 @@ function serviceLabel(item: ShipmentItem) {
           </DialogTitle>
           <DialogDescription class="text-xs text-[#64748B]">
             Pilih kurir aktif untuk menangani resi
-            <span class="font-mono font-bold text-[#173B63]">
+            <span class="font-mono font-bold text-[#1644E8]">
               {{ assigningShipment?.awb_number }}
             </span>.
           </DialogDescription>
@@ -569,7 +569,7 @@ function serviceLabel(item: ShipmentItem) {
               type="submit"
               size="sm"
               :disabled="assignMutation.isPending.value"
-              class="bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43]"
+              class="bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8]"
             >
               {{ assignMutation.isPending.value ? "Menyimpan..." : "Simpan Penugasan" }}
             </Button>

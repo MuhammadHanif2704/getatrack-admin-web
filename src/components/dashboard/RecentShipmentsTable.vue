@@ -73,7 +73,7 @@ defineProps<{
             class="transition-colors hover:bg-slate-50/80"
           >
             <td class="whitespace-nowrap px-6 py-3.5">
-              <span class="font-mono text-xs font-bold text-[#173B63] tabular-nums">
+              <span class="font-mono text-xs font-bold text-[#1644E8] tabular-nums">
                 {{ item.awb_number }}
               </span>
             </td>

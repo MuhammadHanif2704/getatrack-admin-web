@@ -132,7 +132,7 @@ function handleDelete(item: ServiceAreaItem) {
       </div>
       <Button
         size="sm"
-        class="self-start bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43] sm:self-auto"
+        class="self-start bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8] sm:self-auto"
         @click="openCreate"
       >
         <Plus class="mr-2 h-4 w-4" />
@@ -203,7 +203,7 @@ function handleDelete(item: ServiceAreaItem) {
           </thead>
           <tbody class="divide-y divide-[#E2E8F0]">
             <tr v-for="item in data.data" :key="item.id" class="hover:bg-slate-50/80">
-              <td class="whitespace-nowrap px-6 py-3.5 font-mono text-xs font-bold text-[#173B63]">
+              <td class="whitespace-nowrap px-6 py-3.5 font-mono text-xs font-bold text-[#1644E8]">
                 {{ item.code }}
               </td>
               <td class="whitespace-nowrap px-4 py-3.5 text-xs font-semibold text-[#0F172A]">
@@ -212,7 +212,7 @@ function handleDelete(item: ServiceAreaItem) {
               <td class="whitespace-nowrap px-4 py-3.5 text-xs text-[#0F172A]">
                 {{ item.city?.name || "-" }}
               </td>
-              <td class="whitespace-nowrap px-4 py-3.5 text-xs font-medium text-[#173B63]">
+              <td class="whitespace-nowrap px-4 py-3.5 text-xs font-medium text-[#1644E8]">
                 {{ item.hub_name }}
               </td>
               <td class="max-w-[240px] px-4 py-3.5 text-xs text-[#64748B]">
@@ -296,7 +296,7 @@ function handleDelete(item: ServiceAreaItem) {
               v-model="form.coverage_districts"
               rows="2"
               placeholder="Tambun Selatan, Tambun Utara, Setu..."
-              class="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs text-[#0F172A] focus:border-[#173B63] focus:outline-none"
+              class="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs text-[#0F172A] focus:border-[#1644E8] focus:outline-none"
             />
           </div>
 
@@ -309,7 +309,7 @@ function handleDelete(item: ServiceAreaItem) {
             <Button type="button" variant="outline" size="sm" class="border-[#E2E8F0] text-xs" @click="isFormOpen = false">
               Batal
             </Button>
-            <Button type="submit" size="sm" :disabled="saveMutation.isPending.value" class="bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43]">
+            <Button type="submit" size="sm" :disabled="saveMutation.isPending.value" class="bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8]">
               {{ saveMutation.isPending.value ? "Menyimpan..." : "Simpan" }}
             </Button>
           </DialogFooter>

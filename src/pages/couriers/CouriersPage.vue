@@ -108,7 +108,7 @@ const toggleMutation = useMutation({
 
       <Button
         size="sm"
-        class="self-start bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43] sm:self-auto"
+        class="self-start bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8] sm:self-auto"
         @click="
           editingCourier = null;
           isFormOpen = true;

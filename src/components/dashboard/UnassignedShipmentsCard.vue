@@ -65,7 +65,7 @@ defineProps<{
         class="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-3.5"
       >
         <div class="flex items-center justify-between gap-2">
-          <span class="font-mono text-xs font-bold text-[#173B63] tabular-nums">
+          <span class="font-mono text-xs font-bold text-[#1644E8] tabular-nums">
             {{ item.awb_number }}
           </span>
           <StatusBadge :status="item.status" />

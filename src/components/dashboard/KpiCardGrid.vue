@@ -26,7 +26,7 @@ const cards = computed(() => {
       value: data?.total_shipments ?? 0,
       subtitle: "Seluruh resi terdaftar",
       icon: Package,
-      iconBg: "bg-[#173B63]/10 text-[#173B63]",
+      iconBg: "bg-[#1644E8]/10 text-[#1644E8]",
       highlight: false,
     },
     {

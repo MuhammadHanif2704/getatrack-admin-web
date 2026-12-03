@@ -60,7 +60,7 @@ defineProps<{
           class="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-[#2563EB]"
         />
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <span class="font-mono text-xs font-bold text-[#173B63] tabular-nums">
+          <span class="font-mono text-xs font-bold text-[#1644E8] tabular-nums">
             {{ log.shipment?.awb_number || `Shipment #${log.shipment_id}` }}
           </span>
           <StatusBadge :status="log.status" />

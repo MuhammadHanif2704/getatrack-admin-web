@@ -92,7 +92,7 @@ const { data, isLoading } = useQuery({
 
         <div class="rounded-xl border border-[#E2E8F0] bg-white p-4">
           <p class="text-xs text-[#64748B]">Success Rate</p>
-          <p class="mt-2 text-2xl font-bold text-[#173B63] tabular-nums">
+          <p class="mt-2 text-2xl font-bold text-[#1644E8] tabular-nums">
             {{ data.performance.success_rate }}%
           </p>
         </div>
@@ -134,7 +134,7 @@ const { data, isLoading } = useQuery({
                 <td class="whitespace-nowrap px-6 py-3.5">
                   <button
                     type="button"
-                    class="font-mono text-xs font-bold text-[#173B63] hover:underline"
+                    class="font-mono text-xs font-bold text-[#1644E8] hover:underline"
                     @click="router.push(`/shipments/${shp.id}`)"
                   >
                     {{ shp.awb_number }}

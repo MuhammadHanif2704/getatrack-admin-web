@@ -166,7 +166,7 @@ function handleChangePassword() {
         <div class="rounded-xl border border-[#E2E8F0] bg-white p-6">
           <div class="flex flex-col items-center text-center">
             <div
-              class="flex h-20 w-20 items-center justify-center rounded-full bg-[#173B63] text-2xl font-bold tracking-wider text-white"
+              class="flex h-20 w-20 items-center justify-center rounded-full bg-[#1644E8] text-2xl font-bold tracking-wider text-white"
             >
               {{ initials }}
             </div>
@@ -174,7 +174,7 @@ function handleChangePassword() {
               {{ profile?.name || "Admin GeTaTrack" }}
             </h2>
             <span
-              class="mt-1.5 inline-flex items-center gap-1.5 rounded-full border border-blue-200 bg-blue-50 px-3 py-0.5 text-xs font-semibold text-[#173B63]"
+              class="mt-1.5 inline-flex items-center gap-1.5 rounded-full border border-blue-200 bg-blue-50 px-3 py-0.5 text-xs font-semibold text-[#1644E8]"
             >
               <ShieldCheck class="h-3.5 w-3.5" />
               Administrator
@@ -209,7 +209,7 @@ function handleChangePassword() {
           @submit.prevent="handleSaveProfile"
         >
           <div class="mb-4 flex items-center gap-2 border-b border-slate-100 pb-3">
-            <User class="h-4 w-4 text-[#173B63]" />
+            <User class="h-4 w-4 text-[#1644E8]" />
             <h3 class="text-sm font-bold text-[#0F172A]">
               Informasi Pribadi
             </h3>
@@ -258,7 +258,7 @@ function handleChangePassword() {
               type="submit"
               size="sm"
               :disabled="updateProfileMutation.isPending.value"
-              class="bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43]"
+              class="bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8]"
             >
               <Save class="mr-1.5 h-3.5 w-3.5" />
               {{
@@ -276,7 +276,7 @@ function handleChangePassword() {
           @submit.prevent="handleChangePassword"
         >
           <div class="mb-4 flex items-center gap-2 border-b border-slate-100 pb-3">
-            <KeyRound class="h-4 w-4 text-[#173B63]" />
+            <KeyRound class="h-4 w-4 text-[#1644E8]" />
             <h3 class="text-sm font-bold text-[#0F172A]">
               Keamanan & Kata Sandi
             </h3>
@@ -357,7 +357,7 @@ function handleChangePassword() {
               type="submit"
               size="sm"
               :disabled="updatePasswordMutation.isPending.value"
-              class="bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43]"
+              class="bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8]"
             >
               <KeyRound class="mr-1.5 h-3.5 w-3.5" />
               {{

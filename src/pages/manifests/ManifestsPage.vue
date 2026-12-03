@@ -95,7 +95,7 @@ function manifestStatusLabel(val: string) {
 
       <Button
         size="sm"
-        class="self-start bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43] sm:self-auto"
+        class="self-start bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8] sm:self-auto"
         @click="isCreateOpen = true"
       >
         <Plus class="mr-2 h-4 w-4" />
@@ -206,7 +206,7 @@ function manifestStatusLabel(val: string) {
               <td class="whitespace-nowrap px-6 py-3.5">
                 <button
                   type="button"
-                  class="font-mono text-xs font-bold text-[#173B63] hover:text-[#2563EB] hover:underline tabular-nums"
+                  class="font-mono text-xs font-bold text-[#1644E8] hover:text-[#2563EB] hover:underline tabular-nums"
                   @click="router.push(`/manifests/${item.id}`)"
                 >
                   {{ item.manifest_number }}

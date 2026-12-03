@@ -247,7 +247,7 @@ function formatStatus(val?: string, label?: string) {
       <div class="grid grid-cols-1 gap-4 lg:grid-cols-3">
         <!-- Detail Paket & Layanan -->
         <div class="rounded-xl border border-[#E2E8F0] bg-white p-5">
-          <div class="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#173B63]">
+          <div class="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1644E8]">
             <Package class="h-4 w-4" />
             Detail Paket & Layanan
           </div>
@@ -267,7 +267,7 @@ function formatStatus(val?: string, label?: string) {
             </div>
             <div class="grid grid-cols-[125px_1fr] items-baseline gap-2 border-b border-slate-100 pb-2">
               <dt class="text-[#64748B]">Jenis Layanan</dt>
-              <dd class="font-semibold uppercase text-[#173B63]">
+              <dd class="font-semibold uppercase text-[#1644E8]">
                 {{ shipment.service_type_label || shipment.service_type }}
               </dd>
             </div>
@@ -294,7 +294,7 @@ function formatStatus(val?: string, label?: string) {
 
         <!-- Data Pengirim -->
         <div class="rounded-xl border border-[#E2E8F0] bg-white p-5">
-          <div class="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#173B63]">
+          <div class="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1644E8]">
             <User class="h-4 w-4" />
             Pengirim (Origin)
           </div>
@@ -316,7 +316,7 @@ function formatStatus(val?: string, label?: string) {
 
         <!-- Data Penerima -->
         <div class="rounded-xl border border-[#E2E8F0] bg-white p-5">
-          <div class="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#173B63]">
+          <div class="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1644E8]">
             <Truck class="h-4 w-4" />
             Penerima (Destination)
           </div>
@@ -340,7 +340,7 @@ function formatStatus(val?: string, label?: string) {
       <!-- Audit Proof of Delivery (POD) -->
       <div class="rounded-xl border border-[#E2E8F0] bg-white p-5">
         <div class="mb-4 flex items-center justify-between">
-          <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#173B63]">
+          <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1644E8]">
             <CheckCircle2 class="h-4 w-4" />
             Audit Proof of Delivery (POD)
           </div>
@@ -488,7 +488,7 @@ function formatStatus(val?: string, label?: string) {
       <div class="grid grid-cols-1 gap-4 lg:grid-cols-3">
         <!-- Timeline Tracking -->
         <div class="rounded-xl border border-[#E2E8F0] bg-white p-5 lg:col-span-2">
-          <h2 class="mb-4 text-xs font-bold uppercase tracking-wider text-[#173B63]">
+          <h2 class="mb-4 text-xs font-bold uppercase tracking-wider text-[#1644E8]">
             Riwayat Pergerakan Paket (Tracking Logs)
           </h2>
 
@@ -508,7 +508,7 @@ function formatStatus(val?: string, label?: string) {
               <span
                 :class="[
                   'absolute -left-[27px] top-1 h-3 w-3 rounded-full border-2 border-white',
-                  idx === 0 ? 'bg-[#173B63]' : 'bg-[#94A3B8]',
+                  idx === 0 ? 'bg-[#1644E8]' : 'bg-[#94A3B8]',
                 ]"
               />
               <div class="flex flex-wrap items-center justify-between gap-1">
@@ -532,7 +532,7 @@ function formatStatus(val?: string, label?: string) {
 
         <!-- Manifest Terkait -->
         <div class="rounded-xl border border-[#E2E8F0] bg-white p-5">
-          <div class="mb-4 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#173B63]">
+          <div class="mb-4 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1644E8]">
             <ClipboardList class="h-4 w-4" />
             Manifest Terkait
           </div>
@@ -552,7 +552,7 @@ function formatStatus(val?: string, label?: string) {
             >
               <button
                 type="button"
-                class="font-mono font-bold text-[#173B63] hover:underline"
+                class="font-mono font-bold text-[#1644E8] hover:underline"
                 @click="router.push(`/manifests/${mnf.id}`)"
               >
                 {{ mnf.manifest_number }}

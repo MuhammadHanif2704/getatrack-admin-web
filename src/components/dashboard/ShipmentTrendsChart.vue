@@ -61,10 +61,20 @@ const chartOption = computed(() => {
         symbol: "circle",
         symbolSize: 6,
         data: items.map((item) => item.created),
-        itemStyle: { color: "#173B63" },
-        lineStyle: { width: 2.5, color: "#173B63" },
+        itemStyle: { color: "#1644E8" },
+        lineStyle: { width: 2.5, color: "#1644E8" },
         areaStyle: {
-          color: "rgba(23, 59, 99, 0.08)",
+          color: {
+            type: "linear",
+            x: 0,
+            y: 0,
+            x2: 0,
+            y2: 1,
+            colorStops: [
+              { offset: 0, color: "rgba(22, 68, 232, 0.16)" },
+              { offset: 1, color: "rgba(22, 68, 232, 0.01)" },
+            ],
+          },
         },
       },
       {
@@ -77,7 +87,17 @@ const chartOption = computed(() => {
         itemStyle: { color: "#059669" },
         lineStyle: { width: 2.5, color: "#059669" },
         areaStyle: {
-          color: "rgba(5, 150, 105, 0.08)",
+          color: {
+            type: "linear",
+            x: 0,
+            y: 0,
+            x2: 0,
+            y2: 1,
+            colorStops: [
+              { offset: 0, color: "rgba(5, 150, 105, 0.14)" },
+              { offset: 1, color: "rgba(5, 150, 105, 0.01)" },
+            ],
+          },
         },
       },
     ],
@@ -86,7 +106,7 @@ const chartOption = computed(() => {
 </script>
 
 <template>
-  <div class="rounded-xl border border-[#E2E8F0] bg-white p-6">
+  <div class="rounded-2xl border border-[#E2E8F0] bg-white p-6">
     <div class="mb-4 flex items-center justify-between">
       <div>
         <h2 class="text-base font-semibold text-[#0F172A]">
@@ -99,7 +119,7 @@ const chartOption = computed(() => {
     </div>
 
     <div v-if="loading" class="h-72">
-      <Skeleton class="h-full w-full rounded-lg" />
+      <Skeleton class="h-full w-full rounded-xl" />
     </div>
 
     <div v-else class="h-72 w-full">

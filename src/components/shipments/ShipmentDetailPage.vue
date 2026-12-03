@@ -173,7 +173,7 @@ const signatureImageUrl = computed(() =>
                   v-for="mnf in shipment.manifests"
                   :key="mnf.id"
                   type="button"
-                  class="rounded bg-[#173B63]/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-[#173B63] hover:bg-[#173B63]/20"
+                  class="rounded bg-[#1644E8]/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-[#1644E8] hover:bg-[#1644E8]/20"
                   @click="router.push(`/manifests/${mnf.id}`)"
                 >
                   {{ mnf.manifest_number }}
@@ -212,7 +212,7 @@ const signatureImageUrl = computed(() =>
             <div>
               <p class="text-[#64748B]">Diterima Oleh</p>
               <p class="mt-0.5 flex items-center gap-1.5 font-bold text-[#0F172A]">
-                <User class="h-3.5 w-3.5 text-[#173B63]" />
+                <User class="h-3.5 w-3.5 text-[#1644E8]" />
                 {{ shipment.proof_of_delivery.recipient_name }}
                 <span
                   v-if="shipment.proof_of_delivery.recipient_relation"
@@ -247,7 +247,7 @@ const signatureImageUrl = computed(() =>
           <!-- Galeri Multi-Foto POD -->
           <div class="space-y-2">
             <p class="flex items-center gap-1.5 text-xs font-semibold text-[#0F172A]">
-              <Camera class="h-3.5 w-3.5 text-[#173B63]" />
+              <Camera class="h-3.5 w-3.5 text-[#1644E8]" />
               Foto Bukti Pengantaran ({{ podPhotos.length }})
             </p>
             <div v-if="podPhotos.length > 0" class="grid grid-cols-2 gap-2.5">
@@ -274,7 +274,7 @@ const signatureImageUrl = computed(() =>
           <!-- Tanda Tangan Digital -->
           <div class="space-y-2">
             <p class="flex items-center gap-1.5 text-xs font-semibold text-[#0F172A]">
-              <FileSignature class="h-3.5 w-3.5 text-[#173B63]" />
+              <FileSignature class="h-3.5 w-3.5 text-[#1644E8]" />
               Tanda Tangan Penerima
             </p>
             <div
@@ -314,7 +314,7 @@ const signatureImageUrl = computed(() =>
             class="relative border-l-2 border-[#E2E8F0] pl-5"
           >
             <span
-              class="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-[#173B63]"
+              class="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-[#1644E8]"
             />
             <div class="flex flex-wrap items-center gap-2.5">
               <StatusBadge :status="log.status" />

@@ -175,7 +175,7 @@ function statusBadgeClass(val?: string) {
       <Button
         size="sm"
         :disabled="isExporting || isLoading"
-        class="self-start bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43] sm:self-auto"
+        class="self-start bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8] sm:self-auto"
         @click="handleExportCsv"
       >
         <Download class="mr-2 h-4 w-4" />
@@ -327,7 +327,7 @@ function statusBadgeClass(val?: string) {
       <div class="rounded-xl border border-[#E2E8F0] bg-white p-5">
         <div class="flex items-center justify-between">
           <span class="text-xs font-semibold text-[#64748B]">Total Pengiriman</span>
-          <div class="rounded-lg bg-slate-100 p-2 text-[#173B63]">
+          <div class="rounded-lg bg-slate-100 p-2 text-[#1644E8]">
             <Package class="h-4 w-4" />
           </div>
         </div>
@@ -389,7 +389,7 @@ function statusBadgeClass(val?: string) {
     <div class="grid grid-cols-1 gap-4 lg:grid-cols-12">
       <!-- Tabel Kinerja Kurir -->
       <div class="rounded-xl border border-[#E2E8F0] bg-white p-5 lg:col-span-8">
-        <div class="mb-4 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#173B63]">
+        <div class="mb-4 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1644E8]">
           <Users class="h-4 w-4" />
           Rekapitulasi Kinerja Kurir
         </div>
@@ -464,7 +464,7 @@ function statusBadgeClass(val?: string) {
 
       <!-- Distribusi Jenis Layanan -->
       <div class="rounded-xl border border-[#E2E8F0] bg-white p-5 lg:col-span-4">
-        <div class="mb-4 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#173B63]">
+        <div class="mb-4 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1644E8]">
           <BarChart3 class="h-4 w-4" />
           Distribusi Layanan
         </div>
@@ -494,7 +494,7 @@ function statusBadgeClass(val?: string) {
             </div>
             <div class="h-2 w-full overflow-hidden rounded-full bg-slate-100">
               <div
-                class="h-full rounded-full bg-[#173B63] transition-all"
+                class="h-full rounded-full bg-[#1644E8] transition-all"
                 :style="{ width: `${srv.percentage}%` }"
               />
             </div>
@@ -556,7 +556,7 @@ function statusBadgeClass(val?: string) {
               <td class="whitespace-nowrap px-6 py-3.5">
                 <button
                   type="button"
-                  class="font-mono text-xs font-bold text-[#173B63] hover:underline tabular-nums"
+                  class="font-mono text-xs font-bold text-[#1644E8] hover:underline tabular-nums"
                   @click="router.push(`/shipments/${item.id}`)"
                 >
                   {{ item.awb_number }}

@@ -92,7 +92,7 @@ function handleCancel() {
             'text-xs font-semibold text-white',
             destructive
               ? 'bg-red-600 hover:bg-red-700'
-              : 'bg-[#173B63] hover:bg-[#102A43]',
+              : 'bg-[#1644E8] hover:bg-[#1236B8]',
           ]"
           :disabled="loading"
           @click="handleConfirm"

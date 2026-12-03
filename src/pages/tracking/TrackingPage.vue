@@ -161,7 +161,7 @@ const { data: formOptions } = useQuery({
               <button
                 v-if="log.shipment"
                 type="button"
-                class="font-mono text-xs font-bold text-[#173B63] hover:text-[#2563EB] hover:underline tabular-nums"
+                class="font-mono text-xs font-bold text-[#1644E8] hover:text-[#2563EB] hover:underline tabular-nums"
                 @click="router.push(`/shipments/${log.shipment.id}`)"
               >
                 {{ log.shipment.awb_number }}

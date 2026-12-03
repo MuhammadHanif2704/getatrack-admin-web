@@ -63,7 +63,7 @@ const sidebarWidthClass = computed(() =>
     >
       <RouterLink to="/dashboard" class="flex items-center gap-3 overflow-hidden">
         <div
-          class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#173B63] text-white"
+          class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#1644E8] text-white shadow-sm shadow-blue-600/25"
         >
           <PackageCheck class="h-5 w-5" />
         </div>
@@ -81,7 +81,7 @@ const sidebarWidthClass = computed(() =>
         v-if="!collapsed"
         type="button"
         title="Ciutkan Sidebar"
-        class="rounded-md p-1.5 text-[#64748B] hover:bg-slate-100 hover:text-[#0F172A]"
+        class="rounded-lg p-1.5 text-[#64748B] hover:bg-blue-50/70 hover:text-[#1644E8]"
         @click="emit('toggle-collapse')"
       >
         <PanelLeftClose class="h-4 w-4" />
@@ -93,7 +93,7 @@ const sidebarWidthClass = computed(() =>
       <button
         type="button"
         title="Perluas Sidebar"
-        class="rounded-md p-1.5 text-[#64748B] hover:bg-slate-100 hover:text-[#0F172A]"
+        class="rounded-lg p-1.5 text-[#64748B] hover:bg-blue-50/70 hover:text-[#1644E8]"
         @click="emit('toggle-collapse')"
       >
         <PanelLeftOpen class="h-4 w-4" />
@@ -109,10 +109,10 @@ const sidebarWidthClass = computed(() =>
           :to="item.to"
           :title="collapsed ? item.title : undefined"
           :class="[
-            'group flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors',
+            'group flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition-all',
             isItemActive(item)
-              ? 'bg-[#173B63] text-white'
-              : 'text-[#64748B] hover:bg-slate-100 hover:text-[#0F172A]',
+              ? 'bg-[#1644E8] text-white shadow-[0_6px_16px_-4px_rgba(22,68,232,0.4)]'
+              : 'text-[#64748B] hover:bg-blue-50/60 hover:text-[#1644E8]',
             collapsed ? 'justify-center px-2' : '',
           ]"
         >
@@ -122,7 +122,7 @@ const sidebarWidthClass = computed(() =>
               'h-4 w-4 shrink-0',
               isItemActive(item)
                 ? 'text-white'
-                : 'text-[#64748B] group-hover:text-[#0F172A]',
+                : 'text-[#64748B] group-hover:text-[#1644E8]',
             ]"
           />
           <span v-if="!collapsed" class="truncate">{{ item.title }}</span>
@@ -134,10 +134,10 @@ const sidebarWidthClass = computed(() =>
             type="button"
             :title="collapsed ? item.title : undefined"
             :class="[
-              'group flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-sm font-medium transition-colors',
+              'group flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-sm font-medium transition-colors',
               isItemActive(item)
-                ? 'bg-slate-100 text-[#173B63]'
-                : 'text-[#64748B] hover:bg-slate-100 hover:text-[#0F172A]',
+                ? 'bg-blue-50/80 text-[#1644E8]'
+                : 'text-[#64748B] hover:bg-blue-50/60 hover:text-[#1644E8]',
               collapsed ? 'justify-center px-2' : '',
             ]"
             @click="toggleGroup(item.title)"
@@ -148,8 +148,8 @@ const sidebarWidthClass = computed(() =>
                 :class="[
                   'h-4 w-4 shrink-0',
                   isItemActive(item)
-                    ? 'text-[#173B63]'
-                    : 'text-[#64748B] group-hover:text-[#0F172A]',
+                    ? 'text-[#1644E8]'
+                    : 'text-[#64748B] group-hover:text-[#1644E8]',
                 ]"
               />
               <span v-if="!collapsed" class="truncate">{{ item.title }}</span>
@@ -172,10 +172,10 @@ const sidebarWidthClass = computed(() =>
               :key="sub.to"
               :to="sub.to"
               :class="[
-                'block rounded-md px-2.5 py-2 text-xs font-medium transition-colors',
+                'block rounded-lg px-2.5 py-2 text-xs font-medium transition-colors',
                 route.path === sub.to
-                  ? 'bg-[#173B63] text-white'
-                  : 'text-[#64748B] hover:bg-slate-100 hover:text-[#0F172A]',
+                  ? 'bg-[#1644E8] text-white'
+                  : 'text-[#64748B] hover:bg-blue-50/60 hover:text-[#1644E8]',
               ]"
             >
               {{ sub.title }}
@@ -189,7 +189,7 @@ const sidebarWidthClass = computed(() =>
     <div class="border-t border-[#E2E8F0] p-3">
       <div
         v-if="!collapsed"
-        class="rounded-lg bg-[#F8FAFC] px-3 py-2 text-[11px] text-[#64748B]"
+        class="rounded-xl bg-[#F4F5F8] px-3 py-2 text-[11px] text-[#64748B]"
       >
         <p class="font-semibold text-[#0F172A]">Admin Portal v1.0</p>
         <p class="mt-0.5">Terhubung ke GeTaTrack API</p>

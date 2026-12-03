@@ -161,7 +161,7 @@ function handleSubmit() {
 
         <!-- Blok Pengirim -->
         <div class="space-y-3 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC]/70 p-3.5">
-          <span class="block text-xs font-bold uppercase tracking-wider text-[#173B63]">
+          <span class="block text-xs font-bold uppercase tracking-wider text-[#1644E8]">
             Data Pengirim (Origin)
           </span>
 
@@ -200,14 +200,14 @@ function handleSubmit() {
               required
               rows="2"
               placeholder="Alamat lengkap penjemputan paket"
-              class="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs text-[#0F172A] focus:border-[#173B63] focus:outline-none"
+              class="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs text-[#0F172A] focus:border-[#1644E8] focus:outline-none"
             />
           </div>
         </div>
 
         <!-- Blok Penerima -->
         <div class="space-y-3 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC]/70 p-3.5">
-          <span class="block text-xs font-bold uppercase tracking-wider text-[#173B63]">
+          <span class="block text-xs font-bold uppercase tracking-wider text-[#1644E8]">
             Data Penerima (Destination)
           </span>
 
@@ -246,7 +246,7 @@ function handleSubmit() {
               required
               rows="2"
               placeholder="Alamat lengkap tujuan pengantaran"
-              class="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs text-[#0F172A] focus:border-[#173B63] focus:outline-none"
+              class="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs text-[#0F172A] focus:border-[#1644E8] focus:outline-none"
             />
           </div>
         </div>
@@ -337,7 +337,7 @@ function handleSubmit() {
             type="submit"
             size="sm"
             :disabled="submitting"
-            class="bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43]"
+            class="bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8]"
           >
             {{
               submitting

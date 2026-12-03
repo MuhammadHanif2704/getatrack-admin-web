@@ -187,7 +187,7 @@ function resetFilters() {
 
       <Button
         size="sm"
-        class="self-start bg-[#173B63] text-xs font-semibold text-white hover:bg-[#102A43] sm:self-auto"
+        class="self-start bg-[#1644E8] text-xs font-semibold text-white hover:bg-[#1236B8] sm:self-auto"
         @click="openCreateDialog"
       >
         <Plus class="mr-2 h-4 w-4" />
@@ -204,7 +204,7 @@ function resetFilters() {
         :class="[
           'rounded-lg px-3 py-1.5 text-xs font-medium transition-colors',
           selectedStatus === tab.value
-            ? 'bg-[#173B63] text-white'
+            ? 'bg-[#1644E8] text-white'
             : 'bg-white text-[#64748B] hover:bg-slate-100 hover:text-[#0F172A]',
         ]"
         @click="
@@ -322,7 +322,7 @@ function resetFilters() {
               <td class="whitespace-nowrap px-6 py-3.5">
                 <button
                   type="button"
-                  class="font-mono text-xs font-bold text-[#173B63] hover:text-[#2563EB] hover:underline tabular-nums"
+                  class="font-mono text-xs font-bold text-[#1644E8] hover:text-[#2563EB] hover:underline tabular-nums"
                   @click="router.push(`/shipments/${item.id}`)"
                 >
                   {{ item.awb_number }}

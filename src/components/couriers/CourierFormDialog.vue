@@ -213,7 +213,7 @@ function handleSubmit() {
             type="submit"
             size="sm"
             :disabled="submitting"
-            class="bg-[#173B63] text-white hover:bg-[#102A43]"
+            class="bg-[#1644E8] text-white hover:bg-[#1236B8]"
           >
             <Loader2 v-if="submitting" class="mr-2 h-3.5 w-3.5 animate-spin" />
             {{ editItem ? "Simpan Perubahan" : "Simpan Kurir" }}

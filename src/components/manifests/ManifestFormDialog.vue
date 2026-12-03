@@ -223,11 +223,11 @@ function handleSubmit() {
                 <input
                   type="checkbox"
                   :checked="selectedShipmentIds.includes(shp.id)"
-                  class="h-4 w-4 rounded border-[#E2E8F0] text-[#173B63]"
+                  class="h-4 w-4 rounded border-[#E2E8F0] text-[#1644E8]"
                   @change="toggleShipmentSelection(shp.id)"
                 />
                 <div>
-                  <p class="font-mono text-xs font-bold text-[#173B63]">
+                  <p class="font-mono text-xs font-bold text-[#1644E8]">
                     {{ shp.awb_number }}
                   </p>
                   <p class="text-[11px] text-[#64748B]">
@@ -257,7 +257,7 @@ function handleSubmit() {
             type="submit"
             size="sm"
             :disabled="submitting"
-            class="bg-[#173B63] text-white hover:bg-[#102A43]"
+            class="bg-[#1644E8] text-white hover:bg-[#1236B8]"
           >
             <Loader2 v-if="submitting" class="mr-2 h-3.5 w-3.5 animate-spin" />
             Terbitkan Manifest
